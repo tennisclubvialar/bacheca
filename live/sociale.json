@@ -1,5 +1,5 @@
 {
- "aggiornato": "09/12 22:42",
+ "aggiornato": "10/12 10:42",
  "finali": "2027-04-04",
  "categorie": [
   {
@@ -75,6 +75,7 @@
     "Imbriaco D.",
     "Martinelli G.",
     "Ottaviani P.",
+    "Pierluigi F.",
     "Pulitelli A.",
     "Romano G.",
     "Romeo A.",
@@ -132,7 +133,10 @@
    "partenza": "2027-02-27",
    "fine": "2027-03-14",
    "quota": 15,
-   "iscritti": []
+   "iscritti": [
+    "Bladier B.",
+    "Malandrino L."
+   ]
   },
   {
    "nome": "Doppio Over 60 Maschile",
