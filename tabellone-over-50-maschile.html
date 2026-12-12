@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tabellone Over 50 Maschile · T.C. Vialar</title>
+<style>
+  html,body{margin:0;background:#081238;color:#fff;font-family:Arial,'Helvetica Neue',Helvetica,sans-serif}
+  header{padding:14px 16px 6px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between}
+  h1{margin:0;font-size:clamp(18px,3.2vw,30px);letter-spacing:.5px}
+  small{color:#B9C5FF}
+  .live{display:inline-flex;align-items:center;gap:6px;color:#DDE84A;font-weight:700;font-size:14px}
+  .live i{width:9px;height:9px;border-radius:50%;background:#DDE84A;animation:p 1.6s infinite}
+  @keyframes p{50%{opacity:.25}}
+  .wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0 8px 24px}
+  img{display:block;width:100%;min-width:980px;height:auto;margin:0 auto;max-width:1920px}
+  .hint{display:none;color:#8FA0D8;font-size:13px;padding:0 16px 8px}
+  @media(max-width:980px){.hint{display:block}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Torneo Sociale · Over 50 Maschile</h1>
+  <span class="live"><i></i> Si aggiorna da solo</span>
+</header>
+<div class="hint">Scorri di lato o ingrandisci con due dita per vedere tutto il tabellone.</div>
+<div class="wrap"><img id="t" alt="Tabellone dell'Over 50 Maschile" src="assets/locandine/tabellone-over-50-maschile.svg"></div>
+<script>
+  var img=document.getElementById('t'), base='assets/locandine/tabellone-over-50-maschile.svg';
+  function refresh(){ var n=new Image(); n.onload=function(){ img.src=n.src; }; n.src=base+'?t='+Date.now(); }
+  setInterval(refresh, 120000);
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) refresh(); });
+</script>
+</body>
+</html>
